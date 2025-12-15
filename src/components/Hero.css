@@ -1,0 +1,27 @@
+.hero {
+  height: 80vh;
+  background: linear-gradient(to right, #2563eb, #1e40af);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  background: white;
+  color: #1e40af;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.hero button:hover {
+  background: #e0e7ff;
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
